@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="1.css">
+    <title>Document</title>
+</head>
+<body>
+    <code><h1>I./ <u>Color cơ bản</u>:</h1></code>
+   <code><h2>1./ <u> rgb & rgba:</u>:</h2></code>    
+   <code><h2>a./ <u>rgb</u>:</h2></code>
+
+<code><table border = "1" class = "table1"><td><ul><li>Css</li></ul> </td><td> <div class = "w">
+  <div class = "box1"></div>
+  <div class = "box2"></div>
+  <div class = "box3"></div>
+
+</div> </td>
+<tr>
+    <td>rgb</td>
+    <td> ( 255 , 0 , 0 )</td>
+    <td>   <div class = "box1"></div></td>
+</tr>
+ <tr>
+    <td>rgb</td>
+    <td> ( 0 , 255 , 0 )</td>
+    <td> <div class = "box2"></div></td>
+</tr>
+<tr>
+    <td>rgb</td>
+    <td> ( 0 , 0 , 255 )</td>
+    <td> <div class = "box3"></div></td> 
+</tr></td></table></code>
+ <h3><code> -> color: rgb ( 0 , 0 , 0 )</code></h3>
+
+ <code><h2>b./ <u>rgba</u>:</h2></code>
+  <table border = "1" class = "table2">
+      <td>
+          <code><h3> color : rgba ( red, blue, gree, <b class = "main">alpha</b> )</h3></code>
+          <code><h3> color : rgba ( ? , ? , ? , <b class = "main">0 -> 1</b> )</h3></code>
+      </td>
+    
+  </table>
+<p><code><h3 class = "define"> - > alpha: Tuỳ chỉnh độ đậm nhạt của màu.</h3></code></p>
+
+ 
+ <code><h2>2./ <u>Hệ màu key</u>: </h2></code>
+ <table border = "1" class = "table3"><td><code>
+<h3>-> color: #<b class = "color1">rr</b><b class = "color2">gg</b><b class = "color3">bb</b></h3></code></td></table>
+
+<code><h3>*<u>VD</u>:</h3></code>
+<code><h3>_ color:<b class = "vd1"> #ff00ff </b>nếu cùng là 1 thì<b class = "vd1"> #f0f</b></h3></code>
+
+<p><code><h3><ul><li><u>Link</u>:</li></ul><a href="https://htmlcolorcodes.com/color-names/"> Web giúp tìm màu</a></h3></code></p>
+
+<h2><code>3./ <u>bgr-image: linear-gradient</u>:</code></h2>
+<code><h3 class = "define"><ul><li> Quy định đổ màu có hướng.</li></ul></h3></code>
+
+<code><table border = "1" class = "table3">
+<td>.box {<p>width: 200px;</p>
+<p>height: 200px;</p>
+<p><b class = "main">background-image: linear-gradient</b>( to bottom left , yellow , violet , rgb(39, 175, 85) ) ;}</p></td></table></code>
+
+<code><h3>*<u>Result</u>:</h3></code>
+ <div class = "box"></div>
+<code><h3>-> <u>Explain</u>: </h3></code>
+<code><h3>_ Mặc định: - Chiều mà mầu đổ sẽ là từ trên xuống.</h3></code>
+
+<code><table border = "1" class = "table4">
+    <tr>
+        <td>to top</td>
+        <td>  [⬆]  </td>
+    </tr>
+    <tr>
+        <td>to left</td>
+        <td>[⬅] </td>
+    </tr>
+    <tr>
+        <td>to right</td>
+        <td>[➡]</td>
+    </tr>
+    <tr>
+        <td>to bottom</td>
+        <td>[⬇]</td>
+    </tr>
+    <tr>
+        <td>to top left</td>
+        <td>[↖]</td>
+    </tr>
+    <tr>
+        <td>to top right</td>
+        <td>[↗]</td>
+    </tr>
+    <tr>
+        <td>to bottom left</td>
+        <td> [↙]</td>
+    </tr></table>
+
+<code><h3><ul><li> <u>VD</u> :bgr-image: linear-gradient: ( <b class = "main">to top left</b> , coler , coler )</li></ul></h3></code>
+
+<code><h2> 4./ <u>background-color: current color</u>: </h2></code>
+<h4 class = "define"><code><ul><li> Kế thừa màu đã có trước đó và màu của thẻ cha. </li></lli></ul></code></h4>
+
+<code><table border = "1" class = "table5"><td><ul><li>Css:</li></ul>.box4 { <p>width: 180px;</p>
+<p>height: 180px;</p>
+<p><b class="main">color</b>:gold;</p>
+<p>background-color: <b class="main">currentcolor</b>;</p>
+<p>outline: 10px inset<b class="main"> currentcolor</b>;</p>
+<p>outline-offset: 20px;}</p></td></table></code>
+
+<h3><code>*<u>Result</u>:</code></h3>
+<div class = "box4"></div>
+<h3><code>-> <u>Explain</u>:</code></h3>
+<h4><code>_ Khi đã đặt màu color đầu tiên thì mấy thẻ sau nếu dùng thuộc tính "currentcolor" thì nó sẽ kế thừa màu ở trước nó chính là color.
+     Vì vậy mấy thẻ sau dù không thấy đặt màu những vẫn hiện là do có tính kế thừa của màu trước đó.</code></h4>
+
+
+</body>
+</html>

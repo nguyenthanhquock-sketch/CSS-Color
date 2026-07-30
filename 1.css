@@ -1,0 +1,64 @@
+body {font-size: 25px;}
+
+.main{color:brown}
+
+body {
+  
+  margin: 0;
+  background-image: url(./photo-1694344512379-58f16b8a3ceb.avif);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.define { color:rgb(4, 67, 35)}
+
+.w { display: flex}
+
+.box {width: 200px;
+height: 200px;
+background-image: linear-gradient(to bottom left ,yellow , violet , rgb(39, 175, 85)) ;
+margin-left: 600px;}
+
+.box1 { width: 10px;
+height: 10px;
+background-color:red;
+margin-right: 20px;
+margin-left: 20px;
+border: 10px inset red}
+
+.box2 { width: 10px;
+height: 10px;
+background-color:green;
+margin-right: 20px;
+margin-left: 20px;
+border: 10px inset green}
+
+.box3 { width: 10px;
+height: 10px;
+background-color:blue;
+margin-right: 20px;
+margin-left: 20px;
+border: 10px inset blue}
+
+.box4 { width: 180px;
+height: 180px;
+color:gold;
+background-color: currentcolor;
+outline: 10px inset currentcolor;
+outline-offset: 20px;
+margin: auto}
+
+.vd1 {color: #ff00ff}
+
+.table1 {margin :auto}
+.table2 {margin :auto}
+.table3 {margin :auto}
+.table4 {margin :auto}
+.table5 {margin :auto}
+
+.color1 {color: red}
+.color2 {color: rgb(17, 51, 173)}
+.color3 {color: rgb(14, 182, 39)}
+
